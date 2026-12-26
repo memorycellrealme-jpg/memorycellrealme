@@ -4,7 +4,7 @@
 
 -[Active Directory Home Lab]
 
-<h2>📺 Cetifications</h2>
+<h2>📺 Certifications</h2>
 
 
 
